@@ -8,14 +8,19 @@ ctrl+P: go to file
 
 ### Theme
 
+
 ctrl+k ctrl-t
+
 Level Up Official
 
 ### Font 
+
 ctrl+,
+
 FiraCode
 
 ## Packages
+
 ```shell
 npm install prop-types
 ```
