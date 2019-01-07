@@ -1,13 +1,22 @@
 # VSCode Configuration 
 
 ctrl+shift+P : all commands
+
 ctrl+P: go to file
 
-## Theme
+## Visual
+
+### Theme
 
 ctrl+k ctrl-t
 Level Up Official
 
-## Font 
+### Font 
 ctrl+,
 FiraCode
+
+## Packages
+```shell
+npm install prop-types
+```
+## Linting
